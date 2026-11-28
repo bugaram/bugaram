@@ -27,7 +27,7 @@ I build for mobile, web and native. Dart and C++ day to day, Go and Rust when th
 ---
 ## Get in touch
 
-[GitHub](https://github.com/fraudar) - [Issues](https://github.com/fraudar/resong/issues)
+[GitHub](https://github.com/bugaram) - [Issues](https://github.com/bugaram/resong/issues)
 
 ---
 
