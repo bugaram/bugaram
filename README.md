@@ -21,10 +21,12 @@
 
 <table align="center"><tbody><tr>
 <td width="38%" align="center">
+  <a href="https://gscompanion.com/units/fern/" title="Fern from Grand Summoners · NextNinja; sprite data via GS Companion">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/fern-idle.png">
-    <img src="./assets/fern-idle.gif" alt="Hand-drawn pixel sprite of Fern, blinking as her hair moves." width="250">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/fern-grand-summoners.png">
+    <img src="./assets/fern-grand-summoners.gif" alt="Fern from Grand Summoners holding her staff in her idle animation." width="250">
   </picture>
+  </a>
 </td>
 <td width="62%" align="center"><img src="./assets/speech.svg" alt="Hey! I'm Ygor. I build mobile apps, web projects and native tools. Mostly Dart and C++, with Go and Rust in the toolbox. Always building something." width="100%"></td>
 </tr></tbody></table>
