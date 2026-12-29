@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="165" viewBox="0 0 454 165">
+  <style>.title{font:700 18px 'Segoe UI', Arial, sans-serif;fill:#DABAF1}.small{font:600 13px 'Segoe UI', Arial, sans-serif;fill:#E6DDEE}.micro{font:11px 'Segoe UI', Arial, sans-serif;fill:#B7ACC3}</style>
+  <rect width="454" height="165" fill="#0d0d0d"/>
+  <text x="20" y="33" class="title">GitHub · public profile</text>
+  <text x="22" y="61" class="small">Public repositories</text><text x="432" y="61" text-anchor="end" class="small">7</text><text x="22" y="86" class="small">Repository stars</text><text x="432" y="86" text-anchor="end" class="small">1</text><text x="22" y="111" class="small">Followers</text><text x="432" y="111" text-anchor="end" class="small">1</text><text x="22" y="151" class="micro">Snapshot from the GitHub API</text>
+  </svg>

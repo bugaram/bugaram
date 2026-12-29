@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="120" viewBox="0 0 620 120">
+  <style>.arrow{animation:enter 1.1s cubic-bezier(.18,.9,.23,1) both,keep 1.6s 1.2s ease-in-out infinite}@keyframes enter{from{transform:translateX(-625px)}}@keyframes keep{50%{transform:translateX(7px)}}@media(prefers-reduced-motion:reduce){.arrow{animation:none}}</style>
+  <g class="arrow">
+   <path d="M10 30H499V8l105 52-105 52V90H10l24-30Z" fill="#13101D"/>
+   <path d="M22 38h470V24l96 36-96 36V82H22l20-22Z" fill="#7F4AA4"/>
+   <path d="M28 42h460V32l88 28-88 28V78H28l18-18Z" fill="#1A1F60"/>
+   <text x="70" y="74" font-family="Impact, 'Arial Black', sans-serif" font-size="38" font-weight="900" letter-spacing="2" fill="#FFFCF8" textLength="394" lengthAdjust="spacingAndGlyphs">TO BE CONTINUED</text>
+   <text x="475" y="74" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#DABAF1">!</text>
+  </g></svg>

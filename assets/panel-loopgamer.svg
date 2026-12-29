@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250">
+  <defs>
+  <pattern id="tone" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#1A1F60" opacity=".3"/></pattern>
+  <clipPath id="crop"><rect x="7" y="7" width="400" height="231"/></clipPath>
+  </defs>
+  <style>
+  .head{font:900 34px Impact, 'Arial Black', sans-serif;fill:#13101D;letter-spacing:.8px}.body{font:620 15px 'Segoe UI', Arial, sans-serif;fill:#13101D}.caption{font:800 11px 'Segoe UI', Arial, sans-serif;fill:#3D354B;letter-spacing:1.1px}
+  .tag{font:14px Impact, 'Arial Black', sans-serif;fill:#FFFCF8;letter-spacing:1px}.mark{font:900 36px 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;fill:#7F4AA4;stroke:#13101D;stroke-width:1.3px;paint-order:stroke}
+  .stamp{transform-origin:371px 168px;animation:ink 2.4s ease-in-out infinite}@keyframes ink{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(-3deg) scale(1.05)}}@media(prefers-reduced-motion:reduce){.stamp{animation:none}}
+  </style>
+  <path d="M13 13H414V244H13Z" fill="#7F4AA4"/>
+  <path d="M7 7H408V238H7Z" fill="#FFFCF8"/>
+  <g clip-path="url(#crop)">
+  <path d="M460 -38 -100 276 M460 -38 -75 276 M460 -38 -50 276 M460 -38 -25 276 M460 -38 0 276 M460 -38 25 276 M460 -38 50 276 M460 -38 75 276 M460 -38 100 276 M460 -38 125 276 M460 -38 150 276 M460 -38 175 276 M460 -38 200 276 M460 -38 225 276 M460 -38 250 276 M460 -38 275 276 M460 -38 300 276 M460 -38 325 276 M460 -38 350 276 M460 -38 375 276 M460 -38 400 276 M460 -38 425 276 M460 -38 450 276 M460 -38 475 276" fill="none" stroke="#1A1F60" stroke-width="1.05" opacity=".10"/>
+  <path d="M291 7h117v147l-59-31Z" fill="url(#tone)"/>
+  </g>
+  <path d="M7 7H408V238H7Z" fill="none" stroke="#13101D" stroke-width="5"/>
+  <path d="M8 8h65L58 36H8ZM256 20h132l-5 22H251Z" fill="#1A1F60"/>
+  <text x="17" y="28" class="tag">#02</text><text x="318" y="36" class="tag" text-anchor="middle">RETRO EMULATION</text>
+  <text x="25" y="84" class="head">LOOPGAMER</text><path d="M26 96h54" stroke="#7F4AA4" stroke-width="5"/>
+  <text x="26" y="122" class="body">Android emulator built around</text><text x="26" y="144" class="body">libretro cores, save states</text><text x="26" y="166" class="body">and Vulkan.</text>
+  <text x="26" y="215" class="caption">FLUTTER · C++ · KOTLIN</text>
+  <text x="370" y="169" text-anchor="middle" class="stamp mark">遊</text></svg>

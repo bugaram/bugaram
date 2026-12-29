@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330">
+  <style>
+  .num{font:900 33px 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;fill:#DABAF1}.head{font:900 28px Impact, 'Arial Black', sans-serif;fill:#13101D;letter-spacing:1px}.body{font:700 17px 'Segoe UI', Arial, sans-serif;fill:#3D354B}
+  .entry{animation:nudge .52s ease-out both}@keyframes nudge{from{transform:translateX(-8px);opacity:0}}@media(prefers-reduced-motion:reduce){.entry{animation:none}}
+  </style>
+  <rect x="9" y="12" width="824" height="306" rx="9" fill="#13101D"/>
+  <rect x="3" y="6" width="824" height="306" rx="9" fill="#F3EBDF" stroke="#13101D" stroke-width="5"/>
+  <rect x="3" y="6" width="824" height="18" rx="9" fill="#7F4AA4" stroke="#13101D" stroke-width="5"/>
+  <g transform="translate(0 0)"><g class="entry" style="animation-delay:0s">
+    <rect x="33" y="40" width="72" height="72" rx="6" fill="#1A1F60" stroke="#13101D" stroke-width="4"/>
+    <text x="69" y="90" text-anchor="middle" class="num">壱</text>
+    <text x="126" y="73" class="head">SHOW UP DAILY</text><text x="126" y="100" class="body">Make something small, even on a slow day.</text>
+  </g></g><g transform="translate(0 92)"><g class="entry" style="animation-delay:0.14s">
+    <rect x="33" y="40" width="72" height="72" rx="6" fill="#1A1F60" stroke="#13101D" stroke-width="4"/>
+    <text x="69" y="90" text-anchor="middle" class="num">弐</text>
+    <text x="126" y="73" class="head">SHIP THE THING</text><text x="126" y="100" class="body">Real projects teach more than perfect plans.</text>
+  </g></g><g transform="translate(0 184)"><g class="entry" style="animation-delay:0.28s">
+    <rect x="33" y="40" width="72" height="72" rx="6" fill="#1A1F60" stroke="#13101D" stroke-width="4"/>
+    <text x="69" y="90" text-anchor="middle" class="num">参</text>
+    <text x="126" y="73" class="head">KEEP IT OPEN</text><text x="126" y="100" class="body">Leave notes and code others can build on.</text>
+  </g></g></svg>

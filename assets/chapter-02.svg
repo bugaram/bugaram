@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="86" viewBox="0 0 840 86">
+  <style>
+  .tab{font:900 29px 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;fill:#FFFCF8}.issue{font:18px Impact, 'Arial Black', sans-serif;fill:#DABAF1;letter-spacing:3px}.head{font:900 40px Impact, 'Arial Black', sans-serif;fill:#FFFCF8;letter-spacing:1.8px}
+  .frame{animation:enter .8s cubic-bezier(.19,.8,.24,1) both}@keyframes enter{from{transform:translateX(-850px)}}
+  @media(prefers-reduced-motion:reduce){.frame{animation:none}}
+  </style>
+  <g class="frame">
+    <path d="M21 10H832l-28 68H1Z" fill="#7F4AA4"/>
+    <path d="M15 4H824l-28 68H-5Z" fill="#1A1F60"/>
+    <path d="M15 4H185l-29 68H-5Z" fill="#7F4AA4"/>
+    <text x="87" y="53" class="tab" text-anchor="middle">第二話</text>
+    <text x="210" y="34" class="issue">CHAPTER 02</text>
+    <text x="208" y="68" class="head">FEATURED ARCS</text>
+    <path d="M693 32h79m-62 14h62m-45 14h45" stroke="#DABAF1" stroke-linecap="round" stroke-width="5" fill="none"/>
+  </g></svg>
